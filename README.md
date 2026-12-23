@@ -1,14 +1,16 @@
 # Sean Rogers
 
-I’m a mathematician based in Chicago. I study symmetry in geometry, and I use problems from my research to explore **how well AI systems reason about mathematics**.
+I’m a mathematician based in Chicago. I spent **five years as a game mathematician at Everi and Bluberi**, designing slot games and testing the mathematics behind them. My work also spans university teaching, mathematical research, and professional AI evaluation.
 
 I’m open to **research scientist and research engineer roles** in AI for mathematics, especially work on **model evaluation, automated theorem proving, and research agents**. I also welcome collaborations in representation theory and Schubert calculus.
 
-## From mathematics to AI evaluation
+## From slot game mathematics to AI evaluation
+
+I worked with game designers to develop slot mechanics, built probability models, and wrote production code. To check the math, I ran simulations and compared the results with theoretical predictions. When the two disagreed, I had to ask whether the discrepancy came from random variation, the model, or the implementation.
+
+I bring that habit to evaluating AI-generated proofs. Can I reproduce the answer by a different method? Can I find a counterexample to a step that sounds convincing? Does the proof answer the question we actually asked?
 
 I earned my PhD in mathematics at UNC–Chapel Hill, specializing in representation theory, Lie theory, and combinatorics. My [papers and dissertation](https://github.com/sean-rogers-t/springer-borel-cayley/tree/master/articles/publications) include work on the Springer morphism and a paper with Shrawan Kumar connecting representations of Levi subgroups to the cohomology of flag varieties.
-
-I’ve taught university mathematics and worked professionally in game mathematics and AI evaluation. For casino games, I developed probability models, wrote production code, and tested predictions with simulations. I bring the same habit to AI-generated proofs. If a model gives a convincing answer, how can I check it by a different method?
 
 ## Two research projects, one question about symmetry
 
