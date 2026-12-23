@@ -1,6 +1,6 @@
 # Sean Rogers
 
-I’m a mathematician based in Chicago. I spent **five years as a game mathematician at Everi and Bluberi**, designing slot games and testing the mathematics behind them. My work also spans university teaching, mathematical research, and professional AI evaluation.
+I’m a mathematician based in Chicago. I spent **five years as a game mathematician** designing slot games and testing the mathematics behind them. My work also spans university teaching, mathematical research, and professional AI evaluation.
 
 I’m open to **research scientist and research engineer roles** in AI for mathematics, especially work on **model evaluation, automated theorem proving, and research agents**. I also welcome collaborations in representation theory and Schubert calculus.
 
