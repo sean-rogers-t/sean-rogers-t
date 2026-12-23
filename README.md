@@ -6,9 +6,11 @@ I’m open to **research scientist and research engineer roles** in AI for mathe
 
 ## Professional AI evaluation
 
-I’ve worked as a mathematics subject-matter expert on generative AI training and evaluation projects. My responsibilities have included designing challenging math problems, writing step-by-step solutions, and giving written feedback on the accuracy and clarity of other solutions.
+I’ve worked as a mathematics subject-matter expert on generative AI training and evaluation projects, with a focus on research-level mathematical reasoning.
 
-A correct final answer can hide a gap in the reasoning. When I review a solution, I look for the first step that doesn’t follow from the assumptions. Useful feedback pinpoints that step and explains what would justify it or why it fails.
+A substantial part of my work involved designing **proof reconstruction** tasks from recent mathematics papers. I gave models the statement of a paper’s main theorem and asked them to construct a proof with as little additional context as possible. The challenge was deciding which definitions, hypotheses, and background results a model needed to understand the problem without giving away the key ideas of the proof.
+
+I also evaluated proposed solutions for mathematical correctness, identified gaps in the reasoning, and wrote detailed feedback explaining where an argument broke down and what would justify the missing step.
 
 ## Game mathematics and academic research
 
