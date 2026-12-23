@@ -4,11 +4,15 @@ I’m a mathematician based in Chicago. I spent **five years as a game mathemati
 
 I’m open to **research scientist and research engineer roles** in AI for mathematics, especially work on **model evaluation, automated theorem proving, and research agents**. I also welcome collaborations in representation theory and Schubert calculus.
 
-## From slot game mathematics to AI evaluation
+## Professional AI evaluation
 
-I worked with game designers to develop slot mechanics, built probability models, and wrote production code. To check the math, I ran simulations and compared the results with theoretical predictions. When the two disagreed, I had to ask whether the discrepancy came from random variation, the model, or the implementation.
+I’ve worked as a mathematics subject-matter expert on generative AI training and evaluation projects. My responsibilities have included designing challenging math problems, writing step-by-step solutions, and giving written feedback on the accuracy and clarity of other solutions.
 
-I bring that habit to evaluating AI-generated proofs. Can I reproduce the answer by a different method? Can I find a counterexample to a step that sounds convincing? Does the proof answer the question we actually asked?
+A correct final answer can hide a gap in the reasoning. When I review a solution, I look for the first step that doesn’t follow from the assumptions. Useful feedback pinpoints that step and explains what would justify it or why it fails.
+
+## Game mathematics and academic research
+
+I worked with game designers to develop slot mechanics, built probability models, and wrote production code. I tested theoretical predictions against simulations. When the results differed, I had to distinguish random variation from errors in the model or the code. I bring the same habit to AI evaluation by looking for an independent way to check a proposed solution.
 
 I earned my PhD in mathematics at UNC–Chapel Hill, specializing in representation theory, Lie theory, and combinatorics. My [papers and dissertation](https://github.com/sean-rogers-t/springer-borel-cayley/tree/master/articles/publications) include work on the Springer morphism and a paper with Shrawan Kumar connecting representations of Levi subgroups to the cohomology of flag varieties.
 
